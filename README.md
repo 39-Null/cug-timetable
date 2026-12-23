@@ -1,4 +1,4 @@
-# 泥地课表 · CUG Timetable
+# CUG Timetable
 
 面向 **中国地质大学（武汉）** 本科生的本地课表 Android 应用。
 
